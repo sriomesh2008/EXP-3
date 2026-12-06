@@ -2,7 +2,7 @@
 
 | **Name:** |Sri Omesh R| **Reg. No.:** |26007881|
 |---|---|---|---|
-| **Date:** |26-9-26| **Batch / Section:** | 26ODJ153 |
+| **Date:** |26-9-2026| **Batch / Section:** | 26ODJ153 |
 
 ---
 
